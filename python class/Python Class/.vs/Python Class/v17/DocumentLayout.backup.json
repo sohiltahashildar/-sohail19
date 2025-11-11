@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sohil\\OneDrive\\Desktop\\python class\\Python Class\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC0D0C86-96D5-421F-8D18-6F97CEB35AC4}|Python Class\\Python Class.pyproj|C:\\Users\\Sohil\\OneDrive\\Desktop\\python class\\Python Class\\Python Class\\Python_Class.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CC0D0C86-96D5-421F-8D18-6F97CEB35AC4}|Python Class\\Python Class.pyproj|solutionrelative:Python Class\\Python_Class.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Python_Class.py",
+              "DocumentMoniker": "C:\\Users\\Sohil\\OneDrive\\Desktop\\python class\\Python Class\\Python Class\\Python_Class.py",
+              "RelativeDocumentMoniker": "Python Class\\Python_Class.py",
+              "ToolTip": "C:\\Users\\Sohil\\OneDrive\\Desktop\\python class\\Python Class\\Python Class\\Python_Class.py",
+              "RelativeToolTip": "Python Class\\Python_Class.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-28T05:41:07.987Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
